@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NV | Premium Digital Agency</title>
+    <meta name="description" content="Designing Digital Experiences That Feel Expensive. Websites that don't just look premium — they sell premium.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="NV | Premium Digital Agency">
+    <meta property="og:description" content="Designing Digital Experiences That Feel Expensive.">
+    <meta property="og:type" content="website">
+
+    <!-- Preload Hero Image for faster LCP -->
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80">
+
+    <!-- Fonts: Playfair Display for headings, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loading">
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <h2 class="preloader-logo">NV.</h2>
+            <div class="preloader-counter"><span id="loader-percent">0</span>%</div>
+            <div class="preloader-line">
+                <div class="preloader-progress" id="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">NV.</a>
+            <div class="nav-links">
+                <a href="#work">Work</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact" class="btn btn-outline-nav">Contact</a>
+            </div>
+            <button class="menu-toggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <!-- Background Video Placeholder: using a high-quality static gradient/video for now -->
+        <div class="hero-video-wrapper">
+            <!-- Ideally a <video> element here with luxury interiors/real estate, using a dark premium placeholder image instead -->
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80" fetchpriority="high" alt="Luxury Real Estate Background" class="hero-media">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Designing Digital Experiences <br> That Feel <span>Expensive.</span></h1>
+            <p class="hero-subtitle">Websites that don’t just look premium — they sell premium.</p>
+            <div class="hero-cta">
+                <a href="#work" class="btn btn-primary">View Work</a>
+                <a href="https://wa.me/919322962133" target="_blank" class="btn btn-secondary">Book a Call</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-by section-padding">
+        <div class="container">
+            <p class="trusted-text">Trusted by industry leaders in real estate, finance, & hospitality</p>
+            <div class="logos-wrapper">
+                <div class="logos-track">
+                    <h3 class="logo-item">AURA RESIDENCES</h3>
+                    <h3 class="logo-item">LUMIÈRE & CO</h3>
+                    <h3 class="logo-item">VANGUARD EST.</h3>
+                    <h3 class="logo-item">OPULENCE HOTELS</h3>
+                    <h3 class="logo-item">ZENITH CAPITAL</h3>
+                    <!-- Duplicate for infinite scroll feel -->
+                    <h3 class="logo-item">AURA RESIDENCES</h3>
+                    <h3 class="logo-item">LUMIÈRE & CO</h3>
+                    <h3 class="logo-item">VANGUARD EST.</h3>
+                    <h3 class="logo-item">OPULENCE HOTELS</h3>
+                    <h3 class="logo-item">ZENITH CAPITAL</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Exclusive Capabilities</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="services-category">
+                <h3 class="category-title">Core Services</h3>
+                <div class="services-grid">
+                    <!-- Core Service 1 -->
+                    <div class="service-card" data-tilt>
+                        <div class="service-icon"><i data-lucide="layout"></i></div>
+                        <h3>Website Design & Development</h3>
+                        <p>Modern, responsive, high-converting digital experiences designed to position your brand as an authority.</p>
+                    </div>
+                    <!-- Core Service 2 -->
+                    <div class="service-card" data-tilt>
+                        <div class="service-icon"><i data-lucide="phone"></i></div>
+                        <h3>AI Voice Agents</h3>
+                        <p>Intelligent automation for calls and lead handling, ensuring your business never misses an opportunity.</p>
+                    </div>
+                    <!-- Core Service 3 -->
+                    <div class="service-card" data-tilt>
+                        <div class="service-icon"><i data-lucide="message-square"></i></div>
+                        <h3>Chatbot Development</h3>
+                        <p>Advanced website and business automation for 24/7 customer support and autonomous sales.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services-category mt-5">
+                <h3 class="category-title">Growth Services</h3>
+                <div class="services-grid">
+                    <!-- Growth Service 1 -->
+                    <div class="service-card" data-tilt>
+                        <div class="service-icon"><i data-lucide="trending-up"></i></div>
+                        <h3>Meta Ads</h3>
+                        <p>Data-driven Facebook & Instagram ad campaigns engineered to capture attention and scale premium leads.</p>
+                    </div>
+                    <!-- Growth Service 2 -->
+                    <div class="service-card" data-tilt>
+                        <div class="service-icon"><i data-lucide="target"></i></div>
+                        <h3>Google Ads Campaigns</h3>
+                        <p>Precision-targeted search campaigns that capture high-intent traffic ready to co ert.</p>
+                    </div>
+                    <!-- Growth Service 3 -->
+                    <div class="service-card" data-tilt>
+                        <div class="service-icon"><i data-lucide="map-pin"></i></div>
+                        <h3>Google Business Profile</h3>
+                        <p>Strategic optimization to dominate local search visibility and drive highly-qualified local leads.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rotating Line Section (Creative Visuals) -->
+    <section class="creative-section">
+        <div class="container creative-container">
+            <div class="creative-visual">
+                <div class="rotating-line"></div>
+                <!-- Glowing orb in center -->
+                <div class="glowing-orb"></div>
+            </div>
+            <div class="creative-content">
+                <ul class="creative-bullets">
+                    <li class="creative-item">Premium Design</li>
+                    <li class="creative-item">High Conversion</li>
+                    <li class="creative-item">Automation Ready</li>
+                    <li class="creative-item">Built for Growth</li>
+                    <li class="creative-item">Luxury Branding</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why My Websites Convert -->
+    <section class="why-convert section-padding">
+        <div class="container">
+            <div class="convert-grid">
+                <div class="convert-text-wrap">
+                    <h2 class="section-title">The anatomy of <br> a high-converting experience.</h2>
+                    <p class="convert-desc">We eliminate friction. Through psychological design principles and elite engineering, we construct pathways that convert visitors into high-ticket clients.</p>
+                </div>
+                <div class="convert-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">240%</div>
+                        <div class="stat-label">Average Conversion Lift</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">< 1s</div>
+                        <div class="stat-label">Load Time Optimization</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10x</div>
+                        <div class="stat-label">ROI on Automated Systems</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects (Horizontal Scroll) -->
+    <section class="projects section-padding" id="work">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Selected Works</h2>
+                <div class="section-line"></div>
+            </div>
+        </div>
+
+        <div class="horizontal-scroll-container">
+            <div class="horizontal-scroll-track" id="projects-track">
+                <!-- Project 1 -->
+                <div class="project-panel">
+                    <a href="https://heavenly-lottery-071251.framer.app/" target="_blank" class="project-image-wrap">
+                        <img src="images/projects/Quora.png" alt="Heavenly Lottery" class="project-img parallax-img" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1518684079-ecc0d21a2245?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                    </a>
+                    <div class="project-info">
+                        <div class="project-details">
+                            <h3><a href="https://heavenly-lottery-071251.framer.app/" target="_blank">Heavenly Lottery</a></h3>
+                            <p class="project-desc">A premium lottery prediction and results platform with high-converting UI.</p>
+                        </div>
+                        <div class="project-contribution">
+                            <span class="contribution-label">Role</span>
+                            <span class="contribution-value">Design & UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-panel">
+                    <a href="https://www.squareyards.com/" target="_blank" class="project-image-wrap">
+                        <img src="images/projects/squareyards.png" alt="Square Yards" class="project-img parallax-img" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                    </a>
+                    <div class="project-info">
+                        <div class="project-details">
+                            <h3><a href="https://www.squareyards.com/" target="_blank">Square Yards</a></h3>
+                            <p class="project-desc">Leading real estate technology platform.</p>
+                        </div>
+                        <div class="project-contribution">
+                            <span class="contribution-label">Role</span>
+                            <span class="contribution-value">UI Optimization</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-panel">
+                    <a href="https://vdigtech.com/digital-marketing/" target="_blank" class="project-image-wrap">
+                        <img src="images/projects/vdigtech.png" alt="VDigTech" class="project-img parallax-img" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                    </a>
+                    <div class="project-info">
+                        <div class="project-details">
+                            <h3><a href="https://vdigtech.com/digital-marketing/" target="_blank">VDigTech</a></h3>
+                            <p class="project-desc">Digital marketing and technology agency.</p>
+                        </div>
+                        <div class="project-contribution">
+                            <span class="contribution-label">Role</span>
+                            <span class="contribution-value">Web Design</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-panel">
+                    <a href="https://cafeuppercrust.com/" target="_blank" class="project-image-wrap">
+                        <img src="images/projects/cafeuppercrust.png" alt="Cafe Uppercrust" class="project-img parallax-img" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                    </a>
+                    <div class="project-info">
+                        <div class="project-details">
+                            <h3><a href="https://cafeuppercrust.com/" target="_blank">Cafe Uppercrust</a></h3>
+                            <p class="project-desc">Premium cafe and bakery brand experience.</p>
+                        </div>
+                        <div class="project-contribution">
+                            <span class="contribution-label">Role</span>
+                            <span class="contribution-value">UI/UX Optimization</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-panel">
+                    <a href="https://mehaafinserv.com/" target="_blank" class="project-image-wrap">
+                        <img src="images/projects/finserve.png" alt="Mehaa Finserv" class="project-img parallax-img" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                        <div class="image-upload-instruction">Place image at: images/projects/finserve.png</div>
+                    </a>
+                    <div class="project-info">
+                        <div class="project-details">
+                            <h3><a href="https://mehaafinserv.com/" target="_blank">Mehaa Finserv</a></h3>
+                            <p class="project-desc">Institutional wealth management platform.</p>
+                        </div>
+                        <div class="project-contribution">
+                            <span class="contribution-label">Role</span>
+                            <span class="contribution-value">Design & UI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing section-padding" id="pricing">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Investment & Value</h2>
+                <p class="section-subtitle">Limited slots available per month to ensure unparalleled quality.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Tier 1 -->
+                <div class="pricing-card">
+                    <h3 class="tier-name">Starter</h3>
+                    <div class="tier-price">Starting from ₹45,000</div>
+                    <p class="tier-desc">Essential high-end presence for emerging premium brands.</p>
+                    <ul class="tier-features">
+                        <li>5-Page Luxury Design</li>
+                        <li>Mobile Responsive Optimization</li>
+                        <li>Basic SEO Setup</li>
+                        <li>Contact Form Integration</li>
+                    </ul>
+                    <a href="https://wa.me/919322962133" target="_blank" class="btn btn-outline-gold w-100">Inquire Now</a>
+                </div>
+
+                <!-- Tier 2 -->
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Most Requested</div>
+                    <h3 class="tier-name">Growth</h3>
+                    <div class="tier-price">Starting from ₹85,000</div>
+                    <p class="tier-desc">Comprehensive digital ecosystem engineered for scaling.</p>
+                    <ul class="tier-features">
+                        <li>Up to 10 Pages Custom Design</li>
+                        <li>Conversion-Rate Optimized UI</li>
+                        <li>Advanced SEO & Meta Tags</li>
+                        <li>Google/Meta Ads Readiness</li>
+                        <li>Basic AI Chatbot Setup</li>
+                    </ul>
+                    <a href="https://wa.me/919322962133" target="_blank" class="btn btn-primary w-100">Inquire Now</a>
+                </div>
+
+                <!-- Tier 3 -->
+                <div class="pricing-card">
+                    <h3 class="tier-name">Elite</h3>
+                    <div class="tier-price">Starting from ₹1,50,000</div>
+                    <p class="tier-desc">The ultimate digital authority suite for established enterprises.</p>
+                    <ul class="tier-features">
+                        <li>Unlimited Pages (Scope-Based)</li>
+                        <li>Bespoke GSAP Animations</li>
+                        <li>Full AI Voice Agent Integration</li>
+                        <li>Complete CRM Connections</li>
+                        <li>Priority Support & Maintenance</li>
+                    </ul>
+                    <a href="https://wa.me/919322962133" target="_blank" class="btn btn-outline-gold w-100">Inquire Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Testimonials -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"NV completely transformed our digital presence. Our conversion rate tripled within the first two months. It genuinely feels like a bespoke digital suit for our brand."</p>
+                    <div class="testimonial-author">
+                        <strong>Marcus Sterling</strong>
+                        <span>CEO, Sterling Real Estate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact CTA -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>Let’s build something powerful for your business.</h2>
+                    <p>Schedule a private consultation to discuss your brand's digital evolution.</p>
+                    <a href="https://wa.me/919322962133" target="_blank" class="btn btn-primary mt-4">Book Consultation</a>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-col">
+                        <h4>Navigation</h4>
+                        <a href="#home">Home</a>
+                        <a href="#work">Work</a>
+                        <a href="#services">Services</a>
+                        <a href="#pricing">Pricing</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Social</h4>
+                        <a href="https://www.instagram.com/mhmmmnavneet/" target="_blank" class="social-link">
+                            <i data-lucide="instagram"></i> Instagram
+                        </a>
+                        <a href="https://www.linkedin.com/in/navneet-verma-32b370312/" target="_blank" class="social-link">
+                            <i data-lucide="linkedin"></i> LinkedIn
+                        </a>
+                        <a href="https://x.com/NAVNEET_CODES" target="_blank" class="social-link">
+                            <i data-lucide="twitter"></i> X (Twitter)
+                        </a>
+                        <a href="https://github.com/NavneetVermaaa" target="_blank" class="social-link">
+                            <i data-lucide="github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NV Agency. All rights reserved.</p>
+                <div class="footer-policy">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <!-- Vanilla Tilt for cards -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
